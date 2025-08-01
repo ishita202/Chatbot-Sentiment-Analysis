@@ -1,0 +1,9 @@
+langchain_ollama
+langchain
+textblob
+streamlit
+vaderSentiment
+nltk
+matplotlib
+wordcloud
+seaborn
